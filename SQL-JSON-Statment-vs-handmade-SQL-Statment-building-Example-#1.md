@@ -85,9 +85,9 @@
              joinUsuario,
              joinModeloInsumo
          ],
-         $where : {
+         $where : [{
              arquivado : 0
-         }
+         }]
      };
 
 ### JS
