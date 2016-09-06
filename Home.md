@@ -3,4 +3,6 @@
 
 ## Query examples
 
-[Example #1 - Complex query using nested objects](https://github.com/manu-de-verdun/sql-json-generator/wiki/SQL-JSON-Statment-vs-handmade-SQL-Statment-building-Example-%231)
+[Example #1 - Complex query using nested objects](https://github.com/manu-de-verdun/sql-json-generator/wiki/Example-%231---Complex-query-using-nested-objects)
+
+[Example #2 - Dynamicaly builded SQL](https://github.com/manu-de-verdun/sql-json-generator/wiki/Example-%232---Dynamicaly-builded-SQL)
