@@ -7,4 +7,4 @@
 
 [Example #2 - Dynamicaly builded SQL](https://github.com/manu-de-verdun/sql-json-generator/wiki/Example-%232---Dynamicaly-builded-SQL)
 
-[Example #3 - Dynamicaly builded SQL](https://github.com/manu-de-verdun/sql-json-generator/wiki/Example-%233---Dynamicaly-builded-SQL)
+[Example #3 - Dynamicaly builded SQL](https://github.com/manu-de-verdun/sql-json-generator/wiki/Example-%233-Dynamicaly-builded-SQL)
