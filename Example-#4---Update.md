@@ -8,7 +8,7 @@
 
         chamadoDAO.update(searchOptions, updateOptions, function (err, result) { callback(err, result);
 
-Update a table (through table DAO uptade function)
+Update a table (through table DAO update function)
 
 
 	this.update = function (searchOptions, updateOptions, callback) {
